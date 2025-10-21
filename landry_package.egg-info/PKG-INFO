@@ -1,0 +1,27 @@
+Metadata-Version: 2.1
+Name: landry-package
+Version: 0.1
+Summary: filter and join functionalities on csv files
+Home-page: https://github.com/KFLandry/landry_package
+Author: Landry
+Author-email: kankeulandry22@gmail.com
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.6
+Description-Content-Type: text/markdown
+License-File: LICENSE
+
+# My Package
+
+filter and join functionalities on csv files
+
+## Installation
+
+You can install the package using pip:
+
+```bash
+pip install landry_package
+```
+
+Faire une fonction qui calcul le nombre de km/annÃ©e 
